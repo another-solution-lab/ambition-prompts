@@ -1,0 +1,10 @@
+# Private / local case files (not published)
+cases/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
