@@ -2,7 +2,7 @@
   "name": "ambition",
   "displayName": "Ambition",
   "version": "1.0.0",
-  "description": "将保守或模糊的原始需求自动升维为高水位、/goal 就绪的 AI Agent 任务书（高度×深度×广度×外部盲测裁判×防作弊护栏×长跑自动驾驶）。输入 /ambition 即可使用。",
+  "description": "让需求更有野心，释放 AI 最大潜能。输入 /ambition，一键把想法升级为高标准、可直接交给 /goal 跑完的任务书。",
   "logo": "assets/logo.svg",
   "author": {
     "name": "Gary Huang",
@@ -14,8 +14,8 @@
     "url": "https://github.com/hjr1391/ambition-prompts.git"
   },
   "suggestedPrompts": [
-    "/ambition 帮我把这份保守需求升维成高水位 /goal 任务书",
-    "/ambition 我们的核心接口响应太慢、准确率也不够，帮我拆成可盲测验收的攻坚任务书",
-    "/ambition 我要做一份季度业务复盘，帮我从“做 PPT”升维成可验证的业务预警机制"
+    "/ambition 帮我把这份需求变得更有野心，充分释放 AI 的潜能",
+    "/ambition 我们的核心模块又慢又不准，帮我重构为能自己盲测验收的高标准任务书",
+    "/ambition 我要做季度业务复盘，帮我从“做份 PPT”升维成真正能辅助拍板的预警机制"
   ]
 }

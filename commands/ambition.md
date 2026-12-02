@@ -1,6 +1,6 @@
 ---
-description: 将保守或模糊的原始需求升维为高水位、/goal 就绪的 AI Agent 任务书（高度×深度×广度×外部盲测裁判×防作弊护栏）
-argument-hint: "<原始需求、环境信息或痛点背景>"
+description: 让需求更有野心，释放 AI 最大潜能（自动重构为高标准 /goal 任务书）
+argument-hint: "<你的想法、原始需求或痛点背景>"
 ---
 
 请严格按照 `skills/ambition/SKILL.md` 中的「Ambition · 野心升维任务书架构师」六维框架（高度 × 深度 × 广度 × 外部盲测裁判 × 防作弊护栏 × `/goal` 长跑自动驾驶）处理下方需求：

@@ -5,18 +5,20 @@
 <h1 align="center">Ambition Prompts · 野心提示词</h1>
 
 <p align="center">
-  <strong>输入 <code>/ambition</code>，把平庸保守的需求一键升维为高水位、<code>/goal</code> 就绪的 AI Agent 任务书。</strong>
+  <strong>让需求更有野心，释放 AI 最大潜能。</strong><br />
+  <sub>Make your prompts more ambitious. Unlock AI's full potential.</sub>
 </p>
 
 <p align="center">
+  输入 <code>/ambition</code>，把一句话想法升级为高标准、可直接交付 AI 自主跑完的行动任务书。<br />
   原生支持 <strong>DeepSeek Harness (<code>dsh</code>) 插件 &amp; Skill</strong> · <strong>Antigravity 插件 &amp; Skill</strong> · <strong>Claude Code / 通用 Agent Skills</strong>
 </p>
 
 ---
 
-> **不是提示词技巧不够花哨，而是人在提需求的那一秒，先替 AI 把天花板设低了。**
+> **很多时候不是 AI 做不到，而是我们提需求的那一秒，先替 AI 设了天花板。**
 >
-> 灵感源自 Claude Code 桌面版负责人 Felix Rieseberg 的方法论 [*How to be more ambitious: a tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)，并补齐了 Agent 无人值守长跑最关键的**外部盲测裁判**、**防作弊护栏（Anti-Reward-Hacking）**与 **`/goal` 自动驾驶止损机制**。
+> 灵感源自 Claude Code 桌面版负责人 Felix Rieseberg 的方法论 [*How to be more ambitious: a tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)。外壳极简易用，内核完整保留**外部盲测裁判**、**防作弊护栏（Anti-Reward-Hacking）**与 **`/goal` 长跑自动驾驶机制**，既敢定高目标，又跑得稳、验得真。
 
 ---
 
@@ -41,7 +43,7 @@
 
 安装启用后，直接在对话框输入：
 ```text
-/ambition 帮我优化这个边缘盒子的文搜图准确率，目前小目标老漏检
+/ambition 帮我优化这个系统的检索准确率，目前小目标老漏检
 ```
 （支持同时附带截图或文件；也支持通过 `ambition` 技能或 `/skill:ambition` 唤起。）
 
@@ -61,7 +63,7 @@ mkdir -p ~/.dsh/skills && cp -R /tmp/ambition-prompts/skills/ambition ~/.dsh/ski
 git clone https://github.com/hjr1391/ambition-prompts.git ~/.gemini/config/plugins/ambition
 ```
 
-无需重启，下一轮对话即可在 Customizations 页面看到带自定义 Logo 的 **Ambition** 插件，输入 `/ambition <你的需求>` 直接生效。
+无需重启，下一轮对话即可在 Customizations 页面看到带自定义 Logo 的 **Ambition** 插件，输入 `/ambition <你的想法或需求>` 直接生效。
 
 ---
 
@@ -69,20 +71,22 @@ git clone https://github.com/hjr1391/ambition-prompts.git ~/.gemini/config/plugi
 
 - **作为 Skill**：将 `skills/ambition/` 复制到 `~/.agents/skills/ambition/` 或项目 `.agents/skills/ambition/`。
 - **作为 Claude Code 插件 / 命令**：仓库已包含 `.claude-plugin/plugin.json`、`commands/ambition.md` 与 `skills/ambition/SKILL.md`，直接安装即可使用 `/ambition`。
-- **纯手工复制（任意网页聊天框）**：打开 [meta-prompt-ambition-upgrader.md](meta-prompt-ambition-upgrader.md) 复制模板，末尾贴上原始需求发送即可。
+- **纯手工复制（任意网页聊天框）**：打开 [meta-prompt-ambition-upgrader.md](meta-prompt-ambition-upgrader.md) 复制模板，末尾贴上你的原始需求发送即可。
 
 ---
 
-## 核心框架：六维升维
+## 为什么好用：外简内硬的六维升维引擎
 
-| 维度 | 核心动作 | 解决的痛点 |
+你只需要丢进一句普通需求，`/ambition` 会在底层自动完成 6 步升维，产出可直接粘进 `/goal` 自主跑到底的任务书：
+
+| 维度 | 核心动作 | 释放什么潜能 |
 |---|---|---|
-| **高度（Height）** | 名词转动词，从“做交付物”跃迁到“达成业务结果 / 重构机制” | 防止 AI 只做填表执行手，交付后还得拉人开会消化 |
-| **深度（Depth）** | 追问顶尖专家会看哪些**原始材料**、用什么**真实工具**、靠什么**外部裁判** | 打破“请扮演 XX 专家”的换壳话术幻觉，先查根因再动手 |
-| **广度（Breadth）** | 移植相邻领域成熟工程方法（搜索 / 控制 / 审计 / 量化等） | 跳出单一学科天花板，同时严禁尴尬的角色扮演 |
-| **激进靶心（Target）** | 设定“看似不合理”的高水位指标并拒绝保守退缩 | 逼出架构级解法，防止模型在局部最优提前交差 |
+| **高度（Height）** | 名词转动词，从“做交付物”跃迁到“达成业务结果 / 重构机制” | 让 AI 从填表执行手升级为机制设计者，交付即能拍板 |
+| **深度（Depth）** | 追问顶尖专家会看哪些**原始材料**、用什么**真实工具**、靠什么**外部裁判** | 告别“请扮演 XX 专家”的换壳话术，直奔底层真因 |
+| **广度（Breadth）** | 移植相邻领域成熟工程方法（搜索 / 控制 / 审计 / 量化等） | 跳出单一学科惯性，同时严禁尴尬的角色扮演 |
+| **激进靶心（Target）** | 设定足够有挑战的高水位指标，拒绝模型过早妥协 | 逼出架构级突破，不再停留在局部小修小补 |
 | **双边护栏（Guardrails）** | 强制外部盲测基准 + 不可突破的底线不变量 + 消融回滚 | 杜绝无验真幻觉与刷单边指标作弊（如降精度换速度） |
-| **自动驾驶（`/goal` Ready）** | `PROGRESS.md` 断点续跑 + 三道止损退出线 + `≤3600` 字符零交互卡点 | 防止长跑模式上下文压缩失忆、触顶死循环空烧额度 |
+| **自动驾驶（`/goal` Ready）** | `PROGRESS.md` 断点续跑 + 三道止损退出线 + `≤3600` 字符零交互卡点 | 无人值守长跑不失忆、触及物理极限不死循环烧额度 |
 
 ---
 
@@ -95,7 +99,7 @@ git clone https://github.com/hjr1391/ambition-prompts.git ~/.gemini/config/plugi
 | 怎么调参/改提示词都上不去的效果卡点 | **挖深度** | 强制先建外部评测集，查原始中间数据定位真凶 |
 | 单一学科或传统做法已触顶的复杂难题 | **拓广度** | 移植相邻领域成熟工程方法做降维打击 |
 
-> **黄金红线**：只要给 AI 设定「激进目标」，就必须同步锁死**外部自动验真裁判**、**防作弊护栏**与**止损退出线**；没有裁判会放大幻觉，没有止损会烧爆额度。
+> **黄金红线**：只要给 AI 设定「高野心目标」，就必须同步锁死**外部自动验真裁判**、**防作弊护栏**与**止损退出线**；没有裁判会放大幻觉，没有止损会烧爆额度。
 
 ---
 

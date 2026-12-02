@@ -1,7 +1,7 @@
 {
   "name": "ambition",
   "version": "1.0.0",
-  "description": "Upgrade conservative prompts into high-ambition, /goal-ready Agent briefs with /ambition command and bundled ambition skill.",
+  "description": "Make your prompts more ambitious. Unlock AI's full potential — adds the /ambition slash command and bundled ambition skill.",
   "author": {
     "name": "Gary Huang",
     "url": "https://github.com/hjr1391"
