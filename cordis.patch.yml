@@ -1,0 +1,6 @@
+# dsh-plugin-ambition bundle patch
+# Registers the `/ambition` slash command and the bundled `ambition` skill.
+
+- insert:
+    - id: ambition
+      name: "dsh-plugin-ambition"

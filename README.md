@@ -1,10 +1,75 @@
-# Ambition Prompts · 野心提示词
+<p align="center">
+  <img src="assets/logo.svg" alt="Ambition Logo" width="88" height="88" />
+</p>
+
+<h1 align="center">Ambition Prompts · 野心提示词</h1>
+
+<p align="center">
+  <strong>输入 <code>/ambition</code>，把平庸保守的需求一键升维为高水位、<code>/goal</code> 就绪的 AI Agent 任务书。</strong>
+</p>
+
+<p align="center">
+  原生支持 <strong>DeepSeek Harness (<code>dsh</code>) 插件 &amp; Skill</strong> · <strong>Antigravity 插件 &amp; Skill</strong> · <strong>Claude Code / 通用 Agent Skills</strong>
+</p>
+
+---
 
 > **不是提示词技巧不够花哨，而是人在提需求的那一秒，先替 AI 把天花板设低了。**
+>
+> 灵感源自 Claude Code 桌面版负责人 Felix Rieseberg 的方法论 [*How to be more ambitious: a tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)，并补齐了 Agent 无人值守长跑最关键的**外部盲测裁判**、**防作弊护栏（Anti-Reward-Hacking）**与 **`/goal` 自动驾驶止损机制**。
 
-一套把「平庸/保守的原始需求」自动重塑为**高水位 AI Agent / `/goal` 任务书**的通用元提示词工具库。
+---
 
-灵感源自 Claude Code 桌面版负责人 Felix Rieseberg 的方法论 [*How to be more ambitious: a tutorial for humans with models*](https://felixrieseberg.com/how-to-be-more-ambitious-a-tutorial-for-humans-with-models/)，并补齐了 Agent 无人值守长跑实战中最关键的**外部盲测裁判**、**防作弊护栏（Anti-Reward-Hacking）**与 **`/goal` 自动驾驶止损机制**。
+## 一键安装与使用（直接输入 `/ambition`）
+
+### 1. DeepSeek Harness（`dsh` 插件 + 内置 Skill + 自定义 Logo）
+
+**方式 A：作为原生插件导入（推荐，一步获得 `/ambition` 斜杠命令 + `ambition` Skill + 侧边栏 Logo）**
+
+- **Web / Desktop UI 导入**：打开左侧边栏 **Plugins（插件）→ Install（安装）**，输入：
+  ```text
+  github:hjr1391/ambition-prompts#main
+  ```
+- **命令行导入**：
+  ```bash
+  # Web profile
+  dsh plugin --profile web add "github:hjr1391/ambition-prompts#main"
+
+  # Desktop profile
+  dsh plugin --profile desktop add "github:hjr1391/ambition-prompts#main"
+  ```
+
+安装启用后，直接在对话框输入：
+```text
+/ambition 帮我优化这个边缘盒子的文搜图准确率，目前小目标老漏检
+```
+（支持同时附带截图或文件；也支持通过 `ambition` 技能或 `/skill:ambition` 唤起。）
+
+**方式 B：仅导入为轻量 Skill**
+```bash
+git clone https://github.com/hjr1391/ambition-prompts.git /tmp/ambition-prompts
+mkdir -p ~/.dsh/skills && cp -R /tmp/ambition-prompts/skills/ambition ~/.dsh/skills/ambition
+```
+
+---
+
+### 2. Antigravity（原生插件 + Logo + `/ambition` Skill）
+
+将仓库作为插件安装到 `~/.gemini/config/plugins/ambition/`：
+
+```bash
+git clone https://github.com/hjr1391/ambition-prompts.git ~/.gemini/config/plugins/ambition
+```
+
+无需重启，下一轮对话即可在 Customizations 页面看到带自定义 Logo 的 **Ambition** 插件，输入 `/ambition <你的需求>` 直接生效。
+
+---
+
+### 3. Claude Code / Codex / OpenCode / 其他支持 Agent Skills 的工具
+
+- **作为 Skill**：将 `skills/ambition/` 复制到 `~/.agents/skills/ambition/` 或项目 `.agents/skills/ambition/`。
+- **作为 Claude Code 插件 / 命令**：仓库已包含 `.claude-plugin/plugin.json`、`commands/ambition.md` 与 `skills/ambition/SKILL.md`，直接安装即可使用 `/ambition`。
+- **纯手工复制（任意网页聊天框）**：打开 [meta-prompt-ambition-upgrader.md](meta-prompt-ambition-upgrader.md) 复制模板，末尾贴上原始需求发送即可。
 
 ---
 
@@ -12,31 +77,12 @@
 
 | 维度 | 核心动作 | 解决的痛点 |
 |---|---|---|
-| **高度（Height）** | 名词转动词，从“做交付物”跃迁到“达成业务结果/重构机制” | 防止 AI 只做填表执行手，交付后还得拉人开会消化 |
+| **高度（Height）** | 名词转动词，从“做交付物”跃迁到“达成业务结果 / 重构机制” | 防止 AI 只做填表执行手，交付后还得拉人开会消化 |
 | **深度（Depth）** | 追问顶尖专家会看哪些**原始材料**、用什么**真实工具**、靠什么**外部裁判** | 打破“请扮演 XX 专家”的换壳话术幻觉，先查根因再动手 |
-| **广度（Breadth）** | 移植相邻领域成熟工程方法（搜索/控制/审计/编译等） | 跳出单一学科天花板，同时严禁尴尬的角色扮演 |
-| **激进靶心（Target）** | 设定“看起来不合理”的高水位指标并拒绝保守退缩 | 逼出架构级解法，防止模型在局部最优提前交差 |
+| **广度（Breadth）** | 移植相邻领域成熟工程方法（搜索 / 控制 / 审计 / 量化等） | 跳出单一学科天花板，同时严禁尴尬的角色扮演 |
+| **激进靶心（Target）** | 设定“看似不合理”的高水位指标并拒绝保守退缩 | 逼出架构级解法，防止模型在局部最优提前交差 |
 | **双边护栏（Guardrails）** | 强制外部盲测基准 + 不可突破的底线不变量 + 消融回滚 | 杜绝无验真幻觉与刷单边指标作弊（如降精度换速度） |
-| **自动驾驶（`/goal` Ready）** | `PROGRESS.md` 断点续跑 + 三道止损退出线 + ≤3600 字符零交互卡点 | 防止长跑模式上下文压缩失忆、触顶死循环空烧额度 |
-
----
-
-## 快速使用（3 步）
-
-1. 打开 [meta-prompt-ambition-upgrader.md](meta-prompt-ambition-upgrader.md)，复制其中的「通用野心升维元提示词」；
-2. 在末尾粘贴你的**原始需求、环境/工具上下文、核心业务场景或最痛的失败案例**，发给任意强推理模型；
-3. 模型会先给出精炼诊断，再产出一份 `1800 ~ 3600 字符`、带盲测裁判与三道止损线的任务书——直接输入 `/goal ` 粘贴发送即可无人值守开跑。
-
----
-
-## 为什么天生适配 `/goal` 长跑模式？
-
-`/goal` 类无人值守长跑最怕两种翻车：**目标太软（改两下就自评完成）** 或 **盲目死磕（触及物理上限后空烧额度死循环）**。
-
-本模板已内置 `/goal` 自动驾驶三件套：
-- **防敷衍**：Phase 1 先跑 `v0` 自动化基线，Phase 2 单变量消融迭代，指标不涨即回滚；
-- **防失忆**：每轮实验强制写入 `PROGRESS.md`，上下文压缩或断点重开后先读账本，不重复踩旧坑；
-- **防死循环**：内置三道止损线（同向连败 3 次强制换路 / 连续 2 轮架构增益 < 0.5% 证明天花板后合法结项 / 硬阻塞写 `BLOCKED.md` 停机）。
+| **自动驾驶（`/goal` Ready）** | `PROGRESS.md` 断点续跑 + 三道止损退出线 + `≤3600` 字符零交互卡点 | 防止长跑模式上下文压缩失忆、触顶死循环空烧额度 |
 
 ---
 
@@ -57,12 +103,29 @@
 
 ```text
 .
-├── README.md                         # 六维框架总览、/goal 适配说明与决策表
-├── meta-prompt-ambition-upgrader.md  # 通用「野心升维」元提示词模板（/goal Ready）
+├── icon.svg                          # DeepSeek Harness 插件小图标（自包含几何 SVG）
+├── assets/logo.svg                   # Antigravity 插件与 README 高清 Logo（128×128 SVG）
+├── package.json                      # DeepSeek Harness Bundle 清单（dsh.bundle.patch + icon）
+├── cordis.patch.yml                  # DeepSeek Harness Cordis 插件挂载配置
+├── lib/index.js                      # DSH 零依赖插件入口（注册 /ambition 命令 + ambition 技能）
+├── locale/{en,zh}.json               # DSH 插件管理页双语展示元信息
+├── docs/DETAIL{.zh,}.md              # DSH 插件详情页双语说明
+├── plugin.json                       # Antigravity 原生插件清单
+├── .claude-plugin/plugin.json        # Claude Code 插件清单
+├── commands/ambition.md              # 通用 Markdown /ambition 斜杠命令
+├── skills/ambition/SKILL.md          # 统一标准 Agent Skill（单一事实源）
+├── meta-prompt-ambition-upgrader.md  # 独立可复制版通用元提示词
+├── test/plugin.test.mjs              # 插件/清单/SVG/Cordis 单元测试（npm test）
 └── LICENSE                           # MIT License
 ```
 
 ---
+
+## 开发与自测
+
+```bash
+npm test
+```
 
 ## License
 

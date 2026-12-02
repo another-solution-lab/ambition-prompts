@@ -1,0 +1,68 @@
+{
+  "name": "dsh-plugin-ambition",
+  "version": "1.0.0",
+  "description": "Upgrade conservative prompts into high-ambition, /goal-ready Agent briefs with the /ambition slash command and bundled ambition skill.",
+  "icon": "./icon.svg",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./icon": "./icon.svg",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "icon.svg",
+    "locale/*.json",
+    "docs",
+    "lib",
+    "skills",
+    "assets",
+    "commands",
+    "cordis.patch.yml",
+    "plugin.json",
+    "meta-prompt-ambition-upgrader.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/plugin.test.mjs"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Gary Huang",
+    "url": "https://github.com/hjr1391"
+  },
+  "homepage": "https://github.com/hjr1391/ambition-prompts#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hjr1391/ambition-prompts.git"
+  },
+  "bugs": {
+    "url": "https://github.com/hjr1391/ambition-prompts/issues"
+  },
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "ambition",
+    "prompt",
+    "skill",
+    "slash-command",
+    "goal",
+    "antigravity"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": ">=4.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

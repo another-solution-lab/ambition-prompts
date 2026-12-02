@@ -1,0 +1,25 @@
+<svg width="36" height="36" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="ambition-bg" x1="12" y1="12" x2="116" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E1B4B" />
+      <stop offset="48%" stop-color="#4338CA" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="ambition-rim" x1="64" y1="12" x2="64" y2="116" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C7D2FE" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0.1" />
+    </linearGradient>
+    <linearGradient id="ambition-ceiling" x1="22" y1="64" x2="106" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.4" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="1" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.4" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="12" width="104" height="104" rx="24" fill="url(#ambition-bg)" />
+  <rect x="13" y="13" width="102" height="102" rx="23" stroke="url(#ambition-rim)" stroke-width="2" />
+  <path d="M22 64H37" stroke="url(#ambition-ceiling)" stroke-width="5.5" stroke-linecap="round" />
+  <path d="M91 64H106" stroke="url(#ambition-ceiling)" stroke-width="5.5" stroke-linecap="round" />
+  <path d="M36 96L64 32L92 96" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M53 84L64 70L75 84" stroke="#38BDF8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M95 23L97.5 31.5L106 34L97.5 36.5L95 45L92.5 36.5L84 34L92.5 31.5Z" fill="#FDE047" />
+</svg>

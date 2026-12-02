@@ -1,0 +1,12 @@
+{
+  "name": "ambition",
+  "version": "1.0.0",
+  "description": "Upgrade conservative prompts into high-ambition, /goal-ready Agent briefs with /ambition command and bundled ambition skill.",
+  "author": {
+    "name": "Gary Huang",
+    "url": "https://github.com/hjr1391"
+  },
+  "homepage": "https://github.com/hjr1391/ambition-prompts",
+  "repository": "https://github.com/hjr1391/ambition-prompts",
+  "license": "MIT"
+}

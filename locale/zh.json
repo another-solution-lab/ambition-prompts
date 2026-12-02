@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Ambition 野心提示词",
+    "description": "通过 /ambition 斜杠命令与内置 ambition 技能，把保守或模糊的需求一键升维为高水位、/goal 就绪的 Agent 任务书。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
