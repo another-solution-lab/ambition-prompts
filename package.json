@@ -34,15 +34,16 @@
     "name": "Gary Huang",
     "url": "https://github.com/hjr1391"
   },
-  "homepage": "https://github.com/hjr1391/ambition-prompts#readme",
+  "homepage": "https://github.com/another-solution-lab/ambition-prompts#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/hjr1391/ambition-prompts.git"
+    "url": "git+https://github.com/another-solution-lab/ambition-prompts.git"
   },
   "bugs": {
-    "url": "https://github.com/hjr1391/ambition-prompts/issues"
+    "url": "https://github.com/another-solution-lab/ambition-prompts/issues"
   },
   "keywords": [
+    "another-solution-lab",
     "deepseek",
     "deepseek-harness",
     "dsh",

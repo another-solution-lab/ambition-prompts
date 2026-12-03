@@ -18,12 +18,17 @@ test('SKILL.md has valid frontmatter compatible with DSH and Antigravity', async
   assert.ok(skill.content.includes('BLOCKED.md'))
 })
 
-test('SVG icons are self-contained geometric SVGs with no text/script/style', async () => {
+test('SVG icons follow Another Solution Lab Klein Blue 5-rule spec', async () => {
   for (const rel of ['../icon.svg', '../assets/logo.svg']) {
     const svg = await readFile(new URL(rel, import.meta.url), 'utf8')
     assert.ok(svg.includes('<svg'), `${rel} missing <svg>`)
-    assert.ok(svg.includes('viewBox="0 0 128 128"'), `${rel} viewBox mismatch`)
-    assert.ok(!/<(text|script|style|foreignObject)\b/i.test(svg), `${rel} contains forbidden SVG tag`)
+    assert.ok(svg.includes('viewBox="0 0 100 100"'), `${rel} viewBox must be 0 0 100 100`)
+    assert.ok(svg.includes('rx="22" fill="#002FA7"'), `${rel} missing solid Klein Blue base`)
+    assert.ok(svg.includes('cx="77" cy="23" r="6.5" fill="#67E8F9"'), `${rel} missing locked birthmark star`)
+    assert.ok(
+      !/<(text|script|style|foreignObject|linearGradient|radialGradient|filter)\b/i.test(svg),
+      `${rel} contains forbidden SVG tag`,
+    )
   }
 })
 
