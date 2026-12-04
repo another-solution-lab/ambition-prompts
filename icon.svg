@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="36" height="36" role="img" aria-label="Another Solution Lab LAB-01 Ambition Icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="36" height="36" role="img" aria-label="Another Solution Lab LAB-01 Ambition Prompts Icon">
   <rect width="100" height="100" rx="22" fill="#002FA7"/>
-  <path d="M19 58H32M60 58H73" fill="none" stroke="#67E8F9" stroke-width="7.5" stroke-linecap="round"/>
-  <path d="M46 78V31" fill="none" stroke="#FAFAF8" stroke-width="8.5" stroke-linecap="round"/>
-  <path d="M31 44L46 28L61 44" fill="none" stroke="#FAFAF8" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M16 53 H28.5 M71.5 53 H84" stroke="#67E8F9" stroke-opacity="0.6" stroke-width="5.2" stroke-linecap="round"/>
+  <path d="M29 77 L50 25 L71 77" fill="none" stroke="#FAFAF8" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42.5 68.5 L50 57 L57.5 68.5" fill="none" stroke="#67E8F9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
   <circle cx="77" cy="23" r="6.5" fill="#67E8F9"/>
 </svg>
